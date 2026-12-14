@@ -930,25 +930,11 @@
       "category": "ドリンク",
       "image": "https://www.olivenooka.jp/menu/images/menu/k17.png",
       "source": "https://www.olivenooka.jp/menu/data/menu_drink.csv"
-    },
-    {
-      "name": "ジュニアドリンクバー",
-      "price": 132,
-      "category": "ドリンク",
-      "image": "https://www.olivenooka.jp/menu/images/menu/k17.png",
-      "source": "https://www.olivenooka.jp/menu/data/menu_drink.csv"
-    },
-    {
-      "name": "3歳以下のお子様ドリンクバー無料",
-      "price": 0,
-      "category": "ドリンク",
-      "image": "https://www.olivenooka.jp/menu/images/menu/k17.png",
-      "source": "https://www.olivenooka.jp/menu/data/menu_drink.csv"
     }
   ],
-  "updated_at": "2026-12-14T08:20:58.733754+00:00",
+  "updated_at": "2026-12-14T08:27:57.567224+00:00",
   "source": "https://www.olivenooka.jp",
-  "count": 135,
+  "count": 133,
   "categories": [
     "季節限定",
     "前菜",
@@ -974,7 +960,7 @@
     "肉料理": 7,
     "デザート": 15,
     "お子様": 6,
-    "ドリンク": 21
+    "ドリンク": 19
   },
   "status": "snapshot"
 }
