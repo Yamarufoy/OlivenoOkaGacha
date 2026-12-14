@@ -60,6 +60,7 @@ def normalize_image(image_name):
 
     return IMAGE_BASE + image_name.lstrip("/")
 
+
 def parse_csv(csv_text, category, csv_url):
     """CSVを読み込んで商品情報を抽出する。"""
     import re
@@ -67,6 +68,7 @@ def parse_csv(csv_text, category, csv_url):
 
     reader = csv.DictReader(io.StringIO(csv_text))
     items = []
+    seen = set()
 
     for row in reader:
         name = (row.get("name") or "").strip()
@@ -77,59 +79,66 @@ def parse_csv(csv_text, category, csv_url):
         taxin = (row.get("taxin") or "").strip()
         image_name = (row.get("img") or "").strip()
 
-        # HTMLの改行を実際の改行に変換
+        # HTMLタグを処理する
         name = unescape(name)
-        name = re.sub(r"<br\s*/?>", "\n", name, flags=re.I)
+
+        # <br> は商品名の改行なので削除して連結
+        name = re.sub(r"<br\s*/?>", "", name, flags=re.I)
 
         # 画像URL
         image_url = normalize_image(image_name)
 
-        # 商品名欄に複数商品が入っている場合に分割
-        parts = [
-            part.strip()
-            for part in name.split("\n")
-            if part.strip()
-        ]
+        # 商品名欄に複数商品が入っている場合
+        # 価格情報を目印に分割する
+        embedded_items = re.findall(
+            r"([^￥¥]+?)\s*[￥¥]\s*([\d,]+)"
+            r"\s*[（(]\s*税込\s*[￥¥]?\s*([\d,]+)\s*[）)]",
+            name
+        )
 
-        for part in parts:
-            # 商品名欄に価格が含まれている場合
-            embedded = re.search(
-                r"^(.*?)\s*[￥¥]\s*([\d,]+)"
-                r"\s*[（(]\s*税込\s*[￥¥]?\s*([\d,]+)\s*[）)]",
-                part
-            )
-
-            if embedded:
-                item_name = embedded.group(1).strip()
-                item_price = int(embedded.group(3).replace(",", ""))
-
-            else:
-                item_name = part
-
-                # CSVの価格欄を使用
-                try:
-                    if taxin:
-                        item_price = int(
-                            taxin.replace(",", "").replace("円", "")
-                        )
-                    elif price:
-                        item_price = int(
-                            price.replace(",", "").replace("円", "")
-                        )
-                    else:
-                        item_price = None
-                except ValueError:
+        if embedded_items:
+            candidates = [
+                (
+                    item_name.strip(),
+                    int(item_taxin.replace(",", ""))
+                )
+                for item_name, _, item_taxin in embedded_items
+            ]
+        else:
+            try:
+                if taxin:
+                    item_price = int(taxin.replace(",", "").replace("円", ""))
+                elif price:
+                    item_price = int(price.replace(",", "").replace("円", ""))
+                else:
                     item_price = None
+            except ValueError:
+                item_price = None
 
-            if not item_name:
-                continue
+            candidates = [(name, item_price)]
 
-            if item_price is None:
+        for item_name, item_price in candidates:
+            item_name = item_name.strip()
+
+            if not item_name or item_price is None:
                 print(
                     f"[WARNING] 価格を取得できません: "
                     f"{category} / {item_name}"
                 )
                 continue
+
+            # 同じカテゴリー・商品名・価格・画像は重複登録しない
+            key = (
+                category,
+                item_name,
+                item_price,
+                image_url
+            )
+
+            if key in seen:
+                continue
+
+            seen.add(key)
 
             items.append({
                 "name": item_name,
