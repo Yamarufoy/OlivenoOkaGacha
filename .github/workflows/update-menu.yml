@@ -2,9 +2,9 @@
 name: Update official menu data
 
 on:
-  workflow_dispatch:
   schedule:
-    - cron: '17 */6 * * *'
+    - cron: '0 0 * * *'
+  workflow_dispatch:
 
 permissions:
   contents: write
