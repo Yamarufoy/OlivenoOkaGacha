@@ -631,28 +631,14 @@
       "source": "https://www.olivenooka.jp/menu/data/menu_meat.csv"
     },
     {
-      "name": "ハーブ香る豚のポルケッタ",
+      "name": "ハーブ香る豚のポルケッタ～チーズトマトソース～",
       "price": 869,
       "category": "肉料理",
       "image": "https://www.olivenooka.jp/menu/images/menu/g02.png",
       "source": "https://www.olivenooka.jp/menu/data/menu_meat.csv"
     },
     {
-      "name": "～チーズトマトソース～",
-      "price": 869,
-      "category": "肉料理",
-      "image": "https://www.olivenooka.jp/menu/images/menu/g02.png",
-      "source": "https://www.olivenooka.jp/menu/data/menu_meat.csv"
-    },
-    {
-      "name": "ハーブ香る豚のポルケッタ",
-      "price": 869,
-      "category": "肉料理",
-      "image": "https://www.olivenooka.jp/menu/images/menu/g03_grand_202503.png",
-      "source": "https://www.olivenooka.jp/menu/data/menu_meat.csv"
-    },
-    {
-      "name": "～ペッパー＆バルサミコソース～",
+      "name": "ハーブ香る豚のポルケッタ～ペッパー＆バルサミコソース～",
       "price": 869,
       "category": "肉料理",
       "image": "https://www.olivenooka.jp/menu/images/menu/g03_grand_202503.png",
@@ -729,28 +715,14 @@
       "source": "https://www.olivenooka.jp/menu/data/menu_desert.csv"
     },
     {
-      "name": "ショコラケーキ",
+      "name": "ショコラケーキ～カラメルナッツ～",
       "price": 429,
       "category": "デザート",
       "image": "https://www.olivenooka.jp/menu/images/menu/h08.png",
       "source": "https://www.olivenooka.jp/menu/data/menu_desert.csv"
     },
     {
-      "name": "～カラメルナッツ～",
-      "price": 429,
-      "category": "デザート",
-      "image": "https://www.olivenooka.jp/menu/images/menu/h08.png",
-      "source": "https://www.olivenooka.jp/menu/data/menu_desert.csv"
-    },
-    {
-      "name": "バスクチーズケーキ",
-      "price": 539,
-      "category": "デザート",
-      "image": "https://www.olivenooka.jp/menu/images/menu/h09.png",
-      "source": "https://www.olivenooka.jp/menu/data/menu_desert.csv"
-    },
-    {
-      "name": "～オレンジコンフィと苺ソ―ス～",
+      "name": "バスクチーズケーキ～オレンジコンフィと苺ソ―ス～",
       "price": 539,
       "category": "デザート",
       "image": "https://www.olivenooka.jp/menu/images/menu/h09.png",
@@ -827,9 +799,9 @@
       "source": "https://www.olivenooka.jp/menu/data/menu_kids.csv"
     }
   ],
-  "updated_at": "2026-12-14T07:44:28.630566+00:00",
+  "updated_at": "2026-12-14T07:58:47.422622+00:00",
   "source": "https://www.olivenooka.jp",
-  "count": 118,
+  "count": 114,
   "categories": [
     "季節限定",
     "前菜",
@@ -851,8 +823,8 @@
     "米料理": 9,
     "ピッツァ": 11,
     "パスタ": 25,
-    "肉料理": 9,
-    "デザート": 17,
+    "肉料理": 7,
+    "デザート": 15,
     "お子様": 6
   },
   "status": "snapshot"
