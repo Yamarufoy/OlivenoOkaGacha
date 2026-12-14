@@ -797,11 +797,158 @@
       "category": "お子様",
       "image": "https://www.olivenooka.jp/menu/images/menu/i06.png",
       "source": "https://www.olivenooka.jp/menu/data/menu_kids.csv"
+    },
+    {
+      "name": "生ビール　キリン一番搾り",
+      "price": 572,
+      "category": "ドリンク",
+      "image": "https://www.olivenooka.jp/menu/images/menu/k01.png",
+      "source": "https://www.olivenooka.jp/menu/data/menu_drink.csv"
+    },
+    {
+      "name": "ペローニ　ナストロアズーロ（イタリアンプレミアムビール）330ml",
+      "price": 605,
+      "category": "ドリンク",
+      "image": "https://www.olivenooka.jp/menu/images/menu/k07.png",
+      "source": "https://www.olivenooka.jp/menu/data/menu_drink.csv"
+    },
+    {
+      "name": "ハウスワイン白　110ml",
+      "price": 209,
+      "category": "ドリンク",
+      "image": "https://www.olivenooka.jp/menu/images/menu/k03.png",
+      "source": "https://www.olivenooka.jp/menu/data/menu_drink.csv"
+    },
+    {
+      "name": "ハウスワイン　デキャンタ白　440ml",
+      "price": 759,
+      "category": "ドリンク",
+      "image": "https://www.olivenooka.jp/menu/images/menu/k04.png",
+      "source": "https://www.olivenooka.jp/menu/data/menu_drink.csv"
+    },
+    {
+      "name": "ハウスワイン赤　110ml",
+      "price": 209,
+      "category": "ドリンク",
+      "image": "https://www.olivenooka.jp/menu/images/menu/k05.png",
+      "source": "https://www.olivenooka.jp/menu/data/menu_drink.csv"
+    },
+    {
+      "name": "ハウスワイン　デキャンタ赤　440ml",
+      "price": 759,
+      "category": "ドリンク",
+      "image": "https://www.olivenooka.jp/menu/images/menu/k06.png",
+      "source": "https://www.olivenooka.jp/menu/data/menu_drink.csv"
+    },
+    {
+      "name": "マルティーニ　ブリュット　ハーフ(白)　375ml",
+      "price": 1089,
+      "category": "ドリンク",
+      "image": "https://www.olivenooka.jp/menu/images/menu/k11.png",
+      "source": "https://www.olivenooka.jp/menu/data/menu_drink.csv"
+    },
+    {
+      "name": "カーヨ　グランキュヴェ　エクストラドライ(白)750ml",
+      "price": 1529,
+      "category": "ドリンク",
+      "image": "https://www.olivenooka.jp/menu/images/menu/k25.png",
+      "source": "https://www.olivenooka.jp/menu/data/menu_drink.csv"
+    },
+    {
+      "name": "パスクアランブルスコ　デッレミリア(赤)750ml",
+      "price": 1089,
+      "category": "ドリンク",
+      "image": "https://www.olivenooka.jp/menu/images/menu/k20.png",
+      "source": "https://www.olivenooka.jp/menu/data/menu_drink.csv"
+    },
+    {
+      "name": "パスクアロッソヴェネト（赤）750ml",
+      "price": 1089,
+      "category": "ドリンク",
+      "image": "https://www.olivenooka.jp/menu/images/menu/k21.png",
+      "source": "https://www.olivenooka.jp/menu/data/menu_drink.csv"
+    },
+    {
+      "name": "パスクアビアンコヴェネト（白）750ml",
+      "price": 1089,
+      "category": "ドリンク",
+      "image": "https://www.olivenooka.jp/menu/images/menu/k22.png",
+      "source": "https://www.olivenooka.jp/menu/data/menu_drink.csv"
+    },
+    {
+      "name": "アンジェロ・ネロダヴォラ（赤）750ml",
+      "price": 1529,
+      "category": "ドリンク",
+      "image": "https://www.olivenooka.jp/menu/images/menu/k26.png",
+      "source": "https://www.olivenooka.jp/menu/data/menu_drink.csv"
+    },
+    {
+      "name": "マンナラ・ピノグリージョ(白)750ml",
+      "price": 1529,
+      "category": "ドリンク",
+      "image": "https://www.olivenooka.jp/menu/images/menu/k24.png",
+      "source": "https://www.olivenooka.jp/menu/data/menu_drink.csv"
+    },
+    {
+      "name": "サントリー　角ハイボール",
+      "price": 429,
+      "category": "ドリンク",
+      "image": "https://www.olivenooka.jp/menu/images/menu/k13.png",
+      "source": "https://www.olivenooka.jp/menu/data/menu_drink.csv"
+    },
+    {
+      "name": "グレープフルーツサワー",
+      "price": 429,
+      "category": "ドリンク",
+      "image": "https://www.olivenooka.jp/menu/images/menu/k14.png",
+      "source": "https://www.olivenooka.jp/menu/data/menu_drink.csv"
+    },
+    {
+      "name": "レモンサワー",
+      "price": 429,
+      "category": "ドリンク",
+      "image": "https://www.olivenooka.jp/menu/images/menu/k15.png",
+      "source": "https://www.olivenooka.jp/menu/data/menu_drink.csv"
+    },
+    {
+      "name": "サントリーオールフリー",
+      "price": 429,
+      "category": "ドリンク",
+      "image": "https://www.olivenooka.jp/menu/images/menu/k02.png",
+      "source": "https://www.olivenooka.jp/menu/data/menu_drink.csv"
+    },
+    {
+      "name": "ドリンクバー単品",
+      "price": 396,
+      "category": "ドリンク",
+      "image": "https://www.olivenooka.jp/menu/images/menu/k17.png",
+      "source": "https://www.olivenooka.jp/menu/data/menu_drink.csv"
+    },
+    {
+      "name": "セットドリンクバー",
+      "price": 286,
+      "category": "ドリンク",
+      "image": "https://www.olivenooka.jp/menu/images/menu/k17.png",
+      "source": "https://www.olivenooka.jp/menu/data/menu_drink.csv"
+    },
+    {
+      "name": "ジュニアドリンクバー",
+      "price": 132,
+      "category": "ドリンク",
+      "image": "https://www.olivenooka.jp/menu/images/menu/k17.png",
+      "source": "https://www.olivenooka.jp/menu/data/menu_drink.csv"
+    },
+    {
+      "name": "3歳以下のお子様ドリンクバー無料",
+      "price": 0,
+      "category": "ドリンク",
+      "image": "https://www.olivenooka.jp/menu/images/menu/k17.png",
+      "source": "https://www.olivenooka.jp/menu/data/menu_drink.csv"
     }
   ],
-  "updated_at": "2026-12-14T07:58:47.422622+00:00",
+  "updated_at": "2026-12-14T08:05:00.379411+00:00",
   "source": "https://www.olivenooka.jp",
-  "count": 114,
+  "count": 135,
   "categories": [
     "季節限定",
     "前菜",
@@ -812,7 +959,8 @@
     "パスタ",
     "肉料理",
     "デザート",
-    "お子様"
+    "お子様",
+    "ドリンク"
   ],
   "failed_pages": [],
   "page_counts": {
@@ -825,7 +973,8 @@
     "パスタ": 25,
     "肉料理": 7,
     "デザート": 15,
-    "お子様": 6
+    "お子様": 6,
+    "ドリンク": 21
   },
   "status": "snapshot"
 }
