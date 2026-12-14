@@ -113,7 +113,7 @@
       "source": "https://www.olivenooka.jp/menu/topping.html"
     }
   ],
-  "updated_at": "2026-12-14T06:41:00+00:00",
+  "updated_at": "2026-12-14T06:56:51+00:00",
   "source": "https://www.olivenooka.jp/menu/index.html",
   "count": 16,
   "categories": [
@@ -122,18 +122,494 @@
     "パスタ",
     "ピッツァ"
   ],
-  "failed_pages": [],
+  "failed_pages": [
+    "https://www.olivenooka.jp/menu/rice.html: HTTPError: HTTP Error 403: Forbidden",
+    "https://www.olivenooka.jp/menu/kids.html: HTTPError: HTTP Error 403: Forbidden"
+  ],
   "page_counts": {
-    "https://www.olivenooka.jp/menu/index.html#top": 0,
+    "https://www.olivenooka.jp/menu/index.html": 0,
     "https://www.olivenooka.jp/menu/appetizer.html": 0,
     "https://www.olivenooka.jp/menu/salad-and-soup.html": 9,
     "https://www.olivenooka.jp/menu/soup.html": 0,
     "https://www.olivenooka.jp/menu/pasta.html": 3,
     "https://www.olivenooka.jp/menu/pizza.html": 1,
     "https://www.olivenooka.jp/menu/meat-dishes.html": 0,
+    "https://www.olivenooka.jp/menu/dessert.html": 0,
     "https://www.olivenooka.jp/menu/season.html": 0,
     "https://www.olivenooka.jp/menu/topping.html": 3,
     "https://www.olivenooka.jp/menu/alcohol-and-drink.html": 0
+  },
+  "page_images": {
+    "https://www.olivenooka.jp/menu/index.html": [
+      {
+        "url": "https://www.olivenooka.jp/menu/images/common/page_title_menu.png",
+        "alt": "メニュー"
+      },
+      {
+        "url": "https://www.olivenooka.jp/menu/images/common/page_title_season.png",
+        "alt": "期間限定"
+      },
+      {
+        "url": "https://www.olivenooka.jp/menu/images/common/icn_allergen.png",
+        "alt": "アレルゲン・栄養成分情報"
+      },
+      {
+        "url": "https://www.olivenooka.jp/menu/images/common/icn_to.png",
+        "alt": "テイクアウト"
+      },
+      {
+        "url": "https://www.olivenooka.jp/menu/images/common/menu_lunch_b.jpg",
+        "alt": "ランチセット"
+      },
+      {
+        "url": "https://www.olivenooka.jp/menu/images/common/menu_lunch_c.jpg",
+        "alt": "ランチセット"
+      },
+      {
+        "url": "https://www.olivenooka.jp/menu/images/common/menu_morning.jpg",
+        "alt": "モーニングメニュー"
+      },
+      {
+        "url": "https://www.olivenooka.jp/images/common/top.png",
+        "alt": "TOPへ"
+      }
+    ],
+    "https://www.olivenooka.jp/menu/appetizer.html": [
+      {
+        "url": "https://www.olivenooka.jp/menu/images/common/page_title_menu.png",
+        "alt": "メニュー"
+      },
+      {
+        "url": "https://www.olivenooka.jp/menu/images/common/page_title_antipasto.png",
+        "alt": "前菜"
+      },
+      {
+        "url": "https://www.olivenooka.jp/menu/images/common/icn_allergen.png",
+        "alt": "アレルゲン・栄養成分情報"
+      },
+      {
+        "url": "https://www.olivenooka.jp/menu/images/common/icn_to.png",
+        "alt": "テイクアウト"
+      },
+      {
+        "url": "https://www.olivenooka.jp/menu/images/common/menu_lunch_b.jpg",
+        "alt": "ランチセット"
+      },
+      {
+        "url": "https://www.olivenooka.jp/menu/images/common/menu_lunch_c.jpg",
+        "alt": "ランチセット"
+      },
+      {
+        "url": "https://www.olivenooka.jp/menu/images/common/menu_morning.jpg",
+        "alt": "モーニングメニュー"
+      },
+      {
+        "url": "https://www.olivenooka.jp/images/common/top.png",
+        "alt": "TOPへ"
+      }
+    ],
+    "https://www.olivenooka.jp/menu/salad-and-soup.html": [
+      {
+        "url": "https://www.olivenooka.jp/images/header_logo.png",
+        "alt": "オリーブの丘"
+      },
+      {
+        "url": "https://www.olivenooka.jp/images/menu_title.png",
+        "alt": "メニュー"
+      },
+      {
+        "url": "https://www.olivenooka.jp/images/tab_title03.png",
+        "alt": "サラダ＆スープ"
+      },
+      {
+        "url": "https://www.olivenooka.jp/images/menu/dummy.png",
+        "alt": ""
+      },
+      {
+        "url": "https://www.olivenooka.jp/images/menu/dummy.png",
+        "alt": ""
+      },
+      {
+        "url": "https://www.olivenooka.jp/images/menu/dummy.png",
+        "alt": ""
+      },
+      {
+        "url": "https://www.olivenooka.jp/images/menu/dummy.png",
+        "alt": ""
+      },
+      {
+        "url": "https://www.olivenooka.jp/images/menu/dummy.png",
+        "alt": ""
+      },
+      {
+        "url": "https://www.olivenooka.jp/images/menu/dummy.png",
+        "alt": ""
+      },
+      {
+        "url": "https://www.olivenooka.jp/images/menu/dummy.png",
+        "alt": ""
+      },
+      {
+        "url": "https://www.olivenooka.jp/images/menu/dummy.png",
+        "alt": ""
+      },
+      {
+        "url": "https://www.olivenooka.jp/images/menu/dummy.png",
+        "alt": ""
+      },
+      {
+        "url": "https://www.olivenooka.jp/images/icon_takeout.png",
+        "alt": "テイクアウト"
+      },
+      {
+        "url": "https://www.olivenooka.jp/images/menu_lunch_b.jpg",
+        "alt": "ランチセット"
+      },
+      {
+        "url": "https://www.olivenooka.jp/images/menu_lunch_c.jpg",
+        "alt": "ランチセット"
+      },
+      {
+        "url": "https://www.olivenooka.jp/images/menu_morning.jpg",
+        "alt": "モーニングメニュー"
+      },
+      {
+        "url": "https://www.olivenooka.jp/images/footer_logo.png",
+        "alt": "オリーブの丘"
+      },
+      {
+        "url": "https://www.olivenooka.jp/images/footer_icon_x.png",
+        "alt": ""
+      },
+      {
+        "url": "https://www.olivenooka.jp/images/footer_icon_instagram.png",
+        "alt": ""
+      }
+    ],
+    "https://www.olivenooka.jp/menu/soup.html": [
+      {
+        "url": "https://www.olivenooka.jp/menu/images/common/page_title_menu.png",
+        "alt": "メニュー"
+      },
+      {
+        "url": "https://www.olivenooka.jp/menu/images/common/page_title_zuppa.png",
+        "alt": "スープ"
+      },
+      {
+        "url": "https://www.olivenooka.jp/menu/images/common/icn_allergen.png",
+        "alt": "アレルゲン・栄養成分情報"
+      },
+      {
+        "url": "https://www.olivenooka.jp/menu/images/common/icn_to.png",
+        "alt": "テイクアウト"
+      },
+      {
+        "url": "https://www.olivenooka.jp/menu/images/common/menu_lunch_b.jpg",
+        "alt": "ランチセット"
+      },
+      {
+        "url": "https://www.olivenooka.jp/menu/images/common/menu_lunch_c.jpg",
+        "alt": "ランチセット"
+      },
+      {
+        "url": "https://www.olivenooka.jp/menu/images/common/menu_morning.jpg",
+        "alt": "モーニングメニュー"
+      },
+      {
+        "url": "https://www.olivenooka.jp/images/common/top.png",
+        "alt": "TOPへ"
+      }
+    ],
+    "https://www.olivenooka.jp/menu/pasta.html": [
+      {
+        "url": "https://www.olivenooka.jp/menu/images/common/page_title_menu.png",
+        "alt": "メニュー"
+      },
+      {
+        "url": "https://www.olivenooka.jp/menu/images/common/page_title_pasta.png",
+        "alt": "パスタ"
+      },
+      {
+        "url": "https://www.olivenooka.jp/menu/images/common/icn_allergen.png",
+        "alt": "アレルゲン・栄養成分情報"
+      },
+      {
+        "url": "https://www.olivenooka.jp/menu/images/common/page_title_topping.png",
+        "alt": "トッピング"
+      },
+      {
+        "url": "https://www.olivenooka.jp/menu/images/menu/t01.png",
+        "alt": ""
+      },
+      {
+        "url": "https://www.olivenooka.jp/menu/images/menu/t02.png",
+        "alt": ""
+      },
+      {
+        "url": "https://www.olivenooka.jp/menu/images/menu/t03.png",
+        "alt": ""
+      },
+      {
+        "url": "https://www.olivenooka.jp/menu/images/common/icn_to.png",
+        "alt": "テイクアウト"
+      },
+      {
+        "url": "https://www.olivenooka.jp/menu/images/common/menu_lunch_b.jpg",
+        "alt": "ランチセット"
+      },
+      {
+        "url": "https://www.olivenooka.jp/menu/images/common/menu_lunch_c.jpg",
+        "alt": "ランチセット"
+      },
+      {
+        "url": "https://www.olivenooka.jp/menu/images/common/menu_morning.jpg",
+        "alt": "モーニングメニュー"
+      },
+      {
+        "url": "https://www.olivenooka.jp/images/common/top.png",
+        "alt": "TOPへ"
+      }
+    ],
+    "https://www.olivenooka.jp/menu/pizza.html": [
+      {
+        "url": "https://www.olivenooka.jp/menu/images/common/page_title_menu.png",
+        "alt": "メニュー"
+      },
+      {
+        "url": "https://www.olivenooka.jp/menu/images/common/page_title_pizza.png",
+        "alt": "ピッツア"
+      },
+      {
+        "url": "https://www.olivenooka.jp/menu/images/common/icn_allergen.png",
+        "alt": "アレルゲン・栄養成分情報"
+      },
+      {
+        "url": "https://www.olivenooka.jp/menu/images/common/page_title_topping.png",
+        "alt": "トッピング"
+      },
+      {
+        "url": "https://www.olivenooka.jp/menu/images/menu/t04.png",
+        "alt": ""
+      },
+      {
+        "url": "https://www.olivenooka.jp/menu/images/common/icn_to.png",
+        "alt": "テイクアウト"
+      },
+      {
+        "url": "https://www.olivenooka.jp/menu/images/common/menu_lunch_b.jpg",
+        "alt": "ランチセット"
+      },
+      {
+        "url": "https://www.olivenooka.jp/menu/images/common/menu_lunch_c.jpg",
+        "alt": "ランチセット"
+      },
+      {
+        "url": "https://www.olivenooka.jp/menu/images/common/menu_morning.jpg",
+        "alt": "モーニングメニュー"
+      },
+      {
+        "url": "https://www.olivenooka.jp/images/common/top.png",
+        "alt": "TOPへ"
+      }
+    ],
+    "https://www.olivenooka.jp/menu/meat-dishes.html": [
+      {
+        "url": "https://www.olivenooka.jp/menu/images/common/page_title_menu.png",
+        "alt": "メニュー"
+      },
+      {
+        "url": "https://www.olivenooka.jp/menu/images/common/page_title_carne.png",
+        "alt": "肉料理"
+      },
+      {
+        "url": "https://www.olivenooka.jp/menu/images/common/icn_allergen.png",
+        "alt": "アレルゲン・栄養成分情報"
+      },
+      {
+        "url": "https://www.olivenooka.jp/menu/images/common/icn_to.png",
+        "alt": "テイクアウト"
+      },
+      {
+        "url": "https://www.olivenooka.jp/menu/images/common/menu_lunch_b.jpg",
+        "alt": "ランチセット"
+      },
+      {
+        "url": "https://www.olivenooka.jp/menu/images/common/menu_lunch_c.jpg",
+        "alt": "ランチセット"
+      },
+      {
+        "url": "https://www.olivenooka.jp/menu/images/common/menu_morning.jpg",
+        "alt": "モーニングメニュー"
+      },
+      {
+        "url": "https://www.olivenooka.jp/images/common/top.png",
+        "alt": "TOPへ"
+      }
+    ],
+    "https://www.olivenooka.jp/menu/dessert.html": [
+      {
+        "url": "https://www.olivenooka.jp/menu/images/common/page_title_menu.png",
+        "alt": "メニュー"
+      },
+      {
+        "url": "https://www.olivenooka.jp/menu/images/common/page_title_dolce.png",
+        "alt": "デザート"
+      },
+      {
+        "url": "https://www.olivenooka.jp/menu/images/common/icn_allergen.png",
+        "alt": "アレルゲン・栄養成分情報"
+      },
+      {
+        "url": "https://www.olivenooka.jp/menu/images/common/icn_to.png",
+        "alt": "テイクアウト"
+      },
+      {
+        "url": "https://www.olivenooka.jp/menu/images/common/menu_lunch_b.jpg",
+        "alt": "ランチセット"
+      },
+      {
+        "url": "https://www.olivenooka.jp/menu/images/common/menu_lunch_c.jpg",
+        "alt": "ランチセット"
+      },
+      {
+        "url": "https://www.olivenooka.jp/menu/images/common/menu_morning.jpg",
+        "alt": "モーニングメニュー"
+      },
+      {
+        "url": "https://www.olivenooka.jp/images/common/top.png",
+        "alt": "TOPへ"
+      }
+    ],
+    "https://www.olivenooka.jp/menu/season.html": [
+      {
+        "url": "https://www.olivenooka.jp/menu/images/common/page_title_menu.png",
+        "alt": "メニュー"
+      },
+      {
+        "url": "https://www.olivenooka.jp/menu/images/common/page_title_season.png",
+        "alt": "期間限定"
+      },
+      {
+        "url": "https://www.olivenooka.jp/menu/images/common/icn_allergen.png",
+        "alt": "アレルゲン・栄養成分情報"
+      },
+      {
+        "url": "https://www.olivenooka.jp/menu/images/common/icn_to.png",
+        "alt": "テイクアウト"
+      },
+      {
+        "url": "https://www.olivenooka.jp/menu/images/common/menu_lunch_b.jpg",
+        "alt": "ランチセット"
+      },
+      {
+        "url": "https://www.olivenooka.jp/menu/images/common/menu_lunch_c.jpg",
+        "alt": "ランチセット"
+      },
+      {
+        "url": "https://www.olivenooka.jp/menu/images/common/menu_morning.jpg",
+        "alt": "モーニングメニュー"
+      },
+      {
+        "url": "https://www.olivenooka.jp/images/common/top.png",
+        "alt": "TOPへ"
+      }
+    ],
+    "https://www.olivenooka.jp/menu/topping.html": [
+      {
+        "url": "https://www.olivenooka.jp/images/header_logo.png",
+        "alt": "オリーブの丘"
+      },
+      {
+        "url": "https://www.olivenooka.jp/images/menu_title.png",
+        "alt": "メニュー"
+      },
+      {
+        "url": "https://www.olivenooka.jp/images/tab_title12.png",
+        "alt": "トッピングメニュー"
+      },
+      {
+        "url": "https://www.olivenooka.jp/images/menu/dummy.png",
+        "alt": ""
+      },
+      {
+        "url": "https://www.olivenooka.jp/images/icon_takeout.png",
+        "alt": "テイクアウト"
+      },
+      {
+        "url": "https://www.olivenooka.jp/images/menu/dummy.png",
+        "alt": ""
+      },
+      {
+        "url": "https://www.olivenooka.jp/images/icon_takeout.png",
+        "alt": "テイクアウト"
+      },
+      {
+        "url": "https://www.olivenooka.jp/images/menu/dummy.png",
+        "alt": ""
+      },
+      {
+        "url": "https://www.olivenooka.jp/images/icon_takeout.png",
+        "alt": "テイクアウト"
+      },
+      {
+        "url": "https://www.olivenooka.jp/images/menu_lunch_b.jpg",
+        "alt": "ランチセット"
+      },
+      {
+        "url": "https://www.olivenooka.jp/images/menu_lunch_c.jpg",
+        "alt": "ランチセット"
+      },
+      {
+        "url": "https://www.olivenooka.jp/images/menu_morning.jpg",
+        "alt": "モーニングメニュー"
+      },
+      {
+        "url": "https://www.olivenooka.jp/images/footer_logo.png",
+        "alt": "オリーブの丘"
+      },
+      {
+        "url": "https://www.olivenooka.jp/images/footer_icon_x.png",
+        "alt": ""
+      },
+      {
+        "url": "https://www.olivenooka.jp/images/footer_icon_instagram.png",
+        "alt": ""
+      }
+    ],
+    "https://www.olivenooka.jp/menu/alcohol-and-drink.html": [
+      {
+        "url": "https://www.olivenooka.jp/menu/images/common/page_title_menu.png",
+        "alt": "メニュー"
+      },
+      {
+        "url": "https://www.olivenooka.jp/menu/images/common/page_title_drink.png",
+        "alt": "アルコール＆ドリンク"
+      },
+      {
+        "url": "https://www.olivenooka.jp/menu/images/common/icn_allergen.png",
+        "alt": "アレルゲン・栄養成分情報"
+      },
+      {
+        "url": "https://www.olivenooka.jp/menu/images/common/icn_to.png",
+        "alt": "テイクアウト"
+      },
+      {
+        "url": "https://www.olivenooka.jp/menu/images/common/menu_lunch_b.jpg",
+        "alt": "ランチセット"
+      },
+      {
+        "url": "https://www.olivenooka.jp/menu/images/common/menu_lunch_c.jpg",
+        "alt": "ランチセット"
+      },
+      {
+        "url": "https://www.olivenooka.jp/menu/images/common/menu_morning.jpg",
+        "alt": "モーニングメニュー"
+      },
+      {
+        "url": "https://www.olivenooka.jp/images/common/top.png",
+        "alt": "TOPへ"
+      }
+    ]
   },
   "status": "snapshot"
 }
