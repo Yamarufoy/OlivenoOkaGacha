@@ -67,28 +67,28 @@
       "name": "トッピング 半熟卵",
       "price": 110,
       "category": "パスタ",
-      "image": "",
+      "image": "https://www.olivenooka.jp/menu/images/menu/t01.png",
       "source": "https://www.olivenooka.jp/menu/pasta.html"
     },
     {
       "name": "トッピング オリーブの丘特製アイオリソース",
       "price": 110,
       "category": "パスタ",
-      "image": "",
+      "image": "https://www.olivenooka.jp/menu/images/menu/t02.png",
       "source": "https://www.olivenooka.jp/menu/pasta.html"
     },
     {
       "name": "トッピング シャキシャキ野菜ソース",
       "price": 110,
       "category": "パスタ",
-      "image": "",
+      "image": "https://www.olivenooka.jp/menu/images/menu/t03.png",
       "source": "https://www.olivenooka.jp/menu/pasta.html"
     },
     {
       "name": "トッピング はちみつ",
       "price": 110,
       "category": "ピッツァ",
-      "image": "",
+      "image": "https://www.olivenooka.jp/menu/images/menu/t04.png",
       "source": "https://www.olivenooka.jp/menu/pizza.html"
     },
     {
@@ -113,8 +113,27 @@
       "source": "https://www.olivenooka.jp/menu/topping.html"
     }
   ],
-  "updated_at": "2026-12-14T06:24:28+00:00",
+  "updated_at": "2026-12-14T06:41:00+00:00",
   "source": "https://www.olivenooka.jp/menu/index.html",
   "count": 16,
+  "categories": [
+    "サラダ・スープ",
+    "トッピング",
+    "パスタ",
+    "ピッツァ"
+  ],
+  "failed_pages": [],
+  "page_counts": {
+    "https://www.olivenooka.jp/menu/index.html#top": 0,
+    "https://www.olivenooka.jp/menu/appetizer.html": 0,
+    "https://www.olivenooka.jp/menu/salad-and-soup.html": 9,
+    "https://www.olivenooka.jp/menu/soup.html": 0,
+    "https://www.olivenooka.jp/menu/pasta.html": 3,
+    "https://www.olivenooka.jp/menu/pizza.html": 1,
+    "https://www.olivenooka.jp/menu/meat-dishes.html": 0,
+    "https://www.olivenooka.jp/menu/season.html": 0,
+    "https://www.olivenooka.jp/menu/topping.html": 3,
+    "https://www.olivenooka.jp/menu/alcohol-and-drink.html": 0
+  },
   "status": "snapshot"
 }
