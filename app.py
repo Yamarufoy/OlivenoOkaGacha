@@ -107,19 +107,26 @@ IGNORE_NAMES = {
 # --------------------------------------------------
 
 def get_html(url):
-    """公式サイトのHTMLを取得する。"""
-
-    request = Request(
+    req = Request(
         url,
         headers={
-            "User-Agent": USER_AGENT,
-            "Accept-Language": "ja,en-US;q=0.9,en;q=0.8",
+            "User-Agent": (
+                "Mozilla/5.0 (Windows NT 10.0; Win64; x64) "
+                "AppleWebKit/537.36 (KHTML, like Gecko) "
+                "Chrome/131.0.0.0 Safari/537.36"
+            ),
+            "Accept": (
+                "text/html,application/xhtml+xml,"
+                "application/xml;q=0.9,*/*;q=0.8"
+            ),
+            "Accept-Language": "ja-JP,ja;q=0.9",
         },
     )
 
-    with urlopen(request, timeout=TIMEOUT) as response:
-        return response.read()
+    with urlopen(req, timeout=25) as res:
+        raw = res.read()
 
+    return raw
 
 # --------------------------------------------------
 # 文字列処理
@@ -452,6 +459,10 @@ def scrape():
         try:
             html = get_html(url)
             page = BeautifulSoup(html, "html.parser")
+
+            if url.endswith("appetizer.html"):
+                print("HTML確認:")
+                print(page.get_text(" ", strip=True)[:3000])
 
         except Exception as exc:
             message = (
