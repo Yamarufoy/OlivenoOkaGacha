@@ -330,8 +330,22 @@
       "source": "https://www.olivenooka.jp/menu/data/menu_rice.csv"
     },
     {
-      "name": "ライス￥220（税込￥242）<br>ライス(小)￥200(税込￥220)<br>ライス（大）￥300（税込￥330）",
-      "price": null,
+      "name": "ライス",
+      "price": 242,
+      "category": "米料理",
+      "image": "https://www.olivenooka.jp/menu/images/menu/d06.png",
+      "source": "https://www.olivenooka.jp/menu/data/menu_rice.csv"
+    },
+    {
+      "name": "ライス(小)",
+      "price": 220,
+      "category": "米料理",
+      "image": "https://www.olivenooka.jp/menu/images/menu/d06.png",
+      "source": "https://www.olivenooka.jp/menu/data/menu_rice.csv"
+    },
+    {
+      "name": "ライス（大）",
+      "price": 330,
       "category": "米料理",
       "image": "https://www.olivenooka.jp/menu/images/menu/d06.png",
       "source": "https://www.olivenooka.jp/menu/data/menu_rice.csv"
@@ -617,14 +631,28 @@
       "source": "https://www.olivenooka.jp/menu/data/menu_meat.csv"
     },
     {
-      "name": "ハーブ香る豚のポルケッタ<br>～チーズトマトソース～",
+      "name": "ハーブ香る豚のポルケッタ",
       "price": 869,
       "category": "肉料理",
       "image": "https://www.olivenooka.jp/menu/images/menu/g02.png",
       "source": "https://www.olivenooka.jp/menu/data/menu_meat.csv"
     },
     {
-      "name": "ハーブ香る豚のポルケッタ<br>～ペッパー＆バルサミコソース～",
+      "name": "～チーズトマトソース～",
+      "price": 869,
+      "category": "肉料理",
+      "image": "https://www.olivenooka.jp/menu/images/menu/g02.png",
+      "source": "https://www.olivenooka.jp/menu/data/menu_meat.csv"
+    },
+    {
+      "name": "ハーブ香る豚のポルケッタ",
+      "price": 869,
+      "category": "肉料理",
+      "image": "https://www.olivenooka.jp/menu/images/menu/g03_grand_202503.png",
+      "source": "https://www.olivenooka.jp/menu/data/menu_meat.csv"
+    },
+    {
+      "name": "～ペッパー＆バルサミコソース～",
       "price": 869,
       "category": "肉料理",
       "image": "https://www.olivenooka.jp/menu/images/menu/g03_grand_202503.png",
@@ -701,14 +729,28 @@
       "source": "https://www.olivenooka.jp/menu/data/menu_desert.csv"
     },
     {
-      "name": "ショコラケーキ<br>～カラメルナッツ～",
+      "name": "ショコラケーキ",
       "price": 429,
       "category": "デザート",
       "image": "https://www.olivenooka.jp/menu/images/menu/h08.png",
       "source": "https://www.olivenooka.jp/menu/data/menu_desert.csv"
     },
     {
-      "name": "バスクチーズケーキ<br>～オレンジコンフィと苺ソ―ス～",
+      "name": "～カラメルナッツ～",
+      "price": 429,
+      "category": "デザート",
+      "image": "https://www.olivenooka.jp/menu/images/menu/h08.png",
+      "source": "https://www.olivenooka.jp/menu/data/menu_desert.csv"
+    },
+    {
+      "name": "バスクチーズケーキ",
+      "price": 539,
+      "category": "デザート",
+      "image": "https://www.olivenooka.jp/menu/images/menu/h09.png",
+      "source": "https://www.olivenooka.jp/menu/data/menu_desert.csv"
+    },
+    {
+      "name": "～オレンジコンフィと苺ソ―ス～",
       "price": 539,
       "category": "デザート",
       "image": "https://www.olivenooka.jp/menu/images/menu/h09.png",
@@ -785,9 +827,9 @@
       "source": "https://www.olivenooka.jp/menu/data/menu_kids.csv"
     }
   ],
-  "updated_at": "2026-12-14T07:36:41.953211+00:00",
+  "updated_at": "2026-12-14T07:44:28.630566+00:00",
   "source": "https://www.olivenooka.jp",
-  "count": 112,
+  "count": 118,
   "categories": [
     "季節限定",
     "前菜",
@@ -806,11 +848,11 @@
     "前菜": 27,
     "スープ": 3,
     "サラダ": 7,
-    "米料理": 7,
+    "米料理": 9,
     "ピッツァ": 11,
     "パスタ": 25,
-    "肉料理": 7,
-    "デザート": 15,
+    "肉料理": 9,
+    "デザート": 17,
     "お子様": 6
   },
   "status": "snapshot"
