@@ -118,6 +118,16 @@ def parse_csv(csv_text, category, csv_url):
 
             candidates = [(name, item_price)]
 
+            # 自動登録しない商品
+            EXCLUDED_ITEMS = {"ジュニアドリンクバー","3歳以下のお子様ドリンクバー無料",}
+
+            # 除外対象の商品を取り除く
+            candidates = [
+                (item_name, item_price)
+                for item_name, item_price in candidates
+                    if item_name.strip() not in EXCLUDED_ITEMS
+            ]
+
         for item_name, item_price in candidates:
             item_name = item_name.strip()
 
