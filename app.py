@@ -24,6 +24,7 @@ MENU_CATEGORIES = [
     ("肉料理", "menu_meat.csv"),
     ("デザート", "menu_desert.csv"),
     ("お子様", "menu_kids.csv"),
+    ("ドリンク", "menu_drink.csv"),
 ]
 
 USER_AGENT = (
