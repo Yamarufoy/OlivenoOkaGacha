@@ -1,0 +1,120 @@
+{
+  "items": [
+    {
+      "name": "グリーンサラダ",
+      "price": 319,
+      "category": "サラダ・スープ",
+      "image": "https://www.olivenooka.jp/images/menu/dummy.png",
+      "source": "https://www.olivenooka.jp/menu/salad-and-soup.html"
+    },
+    {
+      "name": "シーザーサラダ",
+      "price": 429,
+      "category": "サラダ・スープ",
+      "image": "https://www.olivenooka.jp/images/menu/dummy.png",
+      "source": "https://www.olivenooka.jp/menu/salad-and-soup.html"
+    },
+    {
+      "name": "～クミン香る～キャロットラぺとハーブポークソースのサラダ",
+      "price": 539,
+      "category": "サラダ・スープ",
+      "image": "https://www.olivenooka.jp/images/menu/dummy.png",
+      "source": "https://www.olivenooka.jp/menu/salad-and-soup.html"
+    },
+    {
+      "name": "イタリア産パールモッツァレラのバルサミコサラダ",
+      "price": 649,
+      "category": "サラダ・スープ",
+      "image": "https://www.olivenooka.jp/images/menu/dummy.png",
+      "source": "https://www.olivenooka.jp/menu/salad-and-soup.html"
+    },
+    {
+      "name": "【シェアサイズ】シーザーサラダ （大）",
+      "price": 649,
+      "category": "サラダ・スープ",
+      "image": "https://www.olivenooka.jp/images/menu/dummy.png",
+      "source": "https://www.olivenooka.jp/menu/salad-and-soup.html"
+    },
+    {
+      "name": "【シェアサイズ】～クミン香る～キャロットラぺとハーブポークソースのサラダ（大）",
+      "price": 759,
+      "category": "サラダ・スープ",
+      "image": "https://www.olivenooka.jp/images/menu/dummy.png",
+      "source": "https://www.olivenooka.jp/menu/salad-and-soup.html"
+    },
+    {
+      "name": "コーンポタージュ",
+      "price": 275,
+      "category": "サラダ・スープ",
+      "image": "https://www.olivenooka.jp/images/menu/dummy.png",
+      "source": "https://www.olivenooka.jp/menu/salad-and-soup.html"
+    },
+    {
+      "name": "オニオングラタンスープ",
+      "price": 429,
+      "category": "サラダ・スープ",
+      "image": "https://www.olivenooka.jp/images/menu/dummy.png",
+      "source": "https://www.olivenooka.jp/menu/salad-and-soup.html"
+    },
+    {
+      "name": "丸ごと赤海老の焼きブイヤベース",
+      "price": 649,
+      "category": "サラダ・スープ",
+      "image": "https://www.olivenooka.jp/images/menu/dummy.png",
+      "source": "https://www.olivenooka.jp/menu/salad-and-soup.html"
+    },
+    {
+      "name": "トッピング 半熟卵",
+      "price": 110,
+      "category": "パスタ",
+      "image": "",
+      "source": "https://www.olivenooka.jp/menu/pasta.html"
+    },
+    {
+      "name": "トッピング オリーブの丘特製アイオリソース",
+      "price": 110,
+      "category": "パスタ",
+      "image": "",
+      "source": "https://www.olivenooka.jp/menu/pasta.html"
+    },
+    {
+      "name": "トッピング シャキシャキ野菜ソース",
+      "price": 110,
+      "category": "パスタ",
+      "image": "",
+      "source": "https://www.olivenooka.jp/menu/pasta.html"
+    },
+    {
+      "name": "トッピング はちみつ",
+      "price": 110,
+      "category": "ピッツァ",
+      "image": "",
+      "source": "https://www.olivenooka.jp/menu/pizza.html"
+    },
+    {
+      "name": "トッピング半熟卵",
+      "price": 99,
+      "category": "トッピング",
+      "image": "https://www.olivenooka.jp/images/menu/dummy.png",
+      "source": "https://www.olivenooka.jp/menu/topping.html"
+    },
+    {
+      "name": "トッピング オリーブの丘特製アイオリソース",
+      "price": 99,
+      "category": "トッピング",
+      "image": "https://www.olivenooka.jp/images/menu/dummy.png",
+      "source": "https://www.olivenooka.jp/menu/topping.html"
+    },
+    {
+      "name": "トッピング シャキシャキ野菜ソース",
+      "price": 99,
+      "category": "トッピング",
+      "image": "https://www.olivenooka.jp/images/menu/dummy.png",
+      "source": "https://www.olivenooka.jp/menu/topping.html"
+    }
+  ],
+  "updated_at": "2026-12-14T06:24:28+00:00",
+  "source": "https://www.olivenooka.jp/menu/index.html",
+  "count": 16,
+  "status": "snapshot"
+}
