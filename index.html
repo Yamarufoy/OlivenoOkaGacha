@@ -26,6 +26,12 @@ button{border:0;border-radius:14px;padding:14px 22px;font-size:15px;font-weight:
 <p class="status"><span class="dot" id="dot"></span><span id="status">公式サイトからメニューを取得しています…</span></p>
 <div class="budget-row"><div class="field"><label for="budget">今日の予算（税込）</label><input id="budget" type="number" min="100" max="30000" step="100" value="1000"></div><div class="yen">円</div><button class="go" id="draw" disabled>ガチャを回す ✦</button></div>
 <div class="options" id="categories"></div>
+ <div class="options">
+  <label class="chip">
+    <input type="checkbox" id="excludeDrinkBar">
+    ドリンクバーをガチャ対象から除外する
+  </label>
+</div>
 </section>
 <section class="stage" aria-live="polite"><small>YOUR RANDOM ORDER</small><div class="total" id="total">¥0</div><div class="remain" id="remain">メニュー取得後にガチャを回せます。</div></section>
 <section class="result" id="result"><div class="result-head"><h2>本日のおすすめオーダー</h2><span class="count" id="count"></span></div><div class="items" id="items"></div><div class="actions"><button class="secondary" id="again">もう一度回す ↻</button><button class="secondary" id="copy">結果をコピー</button></div></section>
@@ -54,7 +60,23 @@ function escapeHtml(s){return String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":
 function draw(){
  const budget=Math.floor(Number(document.getElementById("budget").value));
  const cats=[...document.querySelectorAll('#categories input:checked')].map(x=>x.value);
- const pool=menu.filter(x=>cats.includes(x.category));
+
+// ドリンクバー除外チェック
+const excludeDrinkBar = document.getElementById("excludeDrinkBar").checked;
+
+// 抽選対象を絞り込む
+const pool=menu.filter(x=>{
+  if(!cats.includes(x.category)) return false;
+
+  if(
+    excludeDrinkBar &&
+    ["ドリンクバー単品", "セットドリンクバー"].includes(x.name)
+  ){
+    return false;
+  }
+
+  return true;
+});
  if(!Number.isFinite(budget)||budget<100){alert("予算は100円以上で入力してください。");return}
  if(!pool.length){alert("抽選カテゴリを1つ以上選択してください。");return}
  const chosen=[];let sum=0;
