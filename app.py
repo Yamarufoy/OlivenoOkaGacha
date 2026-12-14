@@ -60,43 +60,84 @@ def normalize_image(image_name):
 
     return IMAGE_BASE + image_name.lstrip("/")
 
-
 def parse_csv(csv_text, category, csv_url):
-    """CSVを読み込んで既存ガチャ用の商品形式に変換する。"""
+    """CSVを読み込んで商品情報を抽出する。"""
+    import re
+    from html import unescape
+
     reader = csv.DictReader(io.StringIO(csv_text))
     items = []
 
     for row in reader:
         name = (row.get("name") or "").strip()
-
         if not name:
             continue
 
-        # 税込価格を優先
-        taxin = (row.get("taxin") or "").strip()
         price = (row.get("price") or "").strip()
-
-        if taxin:
-            price_value = taxin
-        else:
-            price_value = price
-
-        try:
-            price_value = int(
-                price_value.replace(",", "").replace("円", "")
-            )
-        except (ValueError, AttributeError):
-            price_value = None
-
+        taxin = (row.get("taxin") or "").strip()
         image_name = (row.get("img") or "").strip()
 
-        items.append({
-            "name": name,
-            "price": price_value,
-            "category": category,
-            "image": normalize_image(image_name),
-            "source": csv_url,
-        })
+        # HTMLの改行を実際の改行に変換
+        name = unescape(name)
+        name = re.sub(r"<br\s*/?>", "\n", name, flags=re.I)
+
+        # 画像URL
+        image_url = normalize_image(image_name)
+
+        # 商品名欄に複数商品が入っている場合に分割
+        parts = [
+            part.strip()
+            for part in name.split("\n")
+            if part.strip()
+        ]
+
+        for part in parts:
+            # 商品名欄に価格が含まれている場合
+            embedded = re.search(
+                r"^(.*?)\s*[￥¥]\s*([\d,]+)"
+                r"\s*[（(]\s*税込\s*[￥¥]?\s*([\d,]+)\s*[）)]",
+                part
+            )
+
+            if embedded:
+                item_name = embedded.group(1).strip()
+                item_price = int(embedded.group(3).replace(",", ""))
+
+            else:
+                item_name = part
+
+                # CSVの価格欄を使用
+                try:
+                    if taxin:
+                        item_price = int(
+                            taxin.replace(",", "").replace("円", "")
+                        )
+                    elif price:
+                        item_price = int(
+                            price.replace(",", "").replace("円", "")
+                        )
+                    else:
+                        item_price = None
+                except ValueError:
+                    item_price = None
+
+            if not item_name:
+                continue
+
+            if item_price is None:
+                print(
+                    f"[WARNING] 価格を取得できません: "
+                    f"{category} / {item_name}"
+                )
+                continue
+
+            items.append({
+                "name": item_name,
+                "price": item_price,
+                "category": category,
+                "image": image_url,
+                "source": csv_url,
+            })
 
     return items
 
