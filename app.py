@@ -3,9 +3,11 @@
 import csv
 import io
 import json
+import re
 import urllib.request
 from datetime import datetime, timezone
 from pathlib import Path
+from html import unescape
 
 BASE_URL = "https://www.olivenooka.jp"
 MENU_BASE = BASE_URL + "/menu/"
@@ -30,6 +32,12 @@ MENU_CATEGORIES = [
 USER_AGENT = (
     "Mozilla/5.0 (compatible; OliveNoOkaMenuUpdater/1.0)"
 )
+
+# 自動登録しない商品
+EXCLUDED_ITEMS = {
+    "ジュニアドリンクバー",
+    "3歳以下のお子様ドリンクバー無料",
+}
 
 
 def fetch_text(url):
@@ -64,9 +72,6 @@ def normalize_image(image_name):
 
 def parse_csv(csv_text, category, csv_url):
     """CSVを読み込んで商品情報を抽出する。"""
-    import re
-    from html import unescape
-
     reader = csv.DictReader(io.StringIO(csv_text))
     items = []
     seen = set()
@@ -83,7 +88,7 @@ def parse_csv(csv_text, category, csv_url):
         # HTMLタグを処理する
         name = unescape(name)
 
-        # <br> は商品名の改行なので削除して連結
+        # <br> は商品名の区切りとして処理
         name = re.sub(r"<br\s*/?>", "", name, flags=re.I)
 
         # 画像URL
@@ -108,9 +113,13 @@ def parse_csv(csv_text, category, csv_url):
         else:
             try:
                 if taxin:
-                    item_price = int(taxin.replace(",", "").replace("円", ""))
+                    item_price = int(
+                        taxin.replace(",", "").replace("円", "")
+                    )
                 elif price:
-                    item_price = int(price.replace(",", "").replace("円", ""))
+                    item_price = int(
+                        price.replace(",", "").replace("円", "")
+                    )
                 else:
                     item_price = None
             except ValueError:
@@ -118,15 +127,21 @@ def parse_csv(csv_text, category, csv_url):
 
             candidates = [(name, item_price)]
 
-            # 自動登録しない商品
-            EXCLUDED_ITEMS = {"ジュニアドリンクバー","3歳以下のお子様ドリンクバー無料",}
+        # 除外対象の商品を取り除く
+        # candidates作成後に実行することで、
+        # 複数商品が1つのname欄にある場合にも対応
+        filtered_candidates = []
 
-            # 除外対象の商品を取り除く
-            candidates = [
-                (item_name, item_price)
-                for item_name, item_price in candidates
-                    if item_name.strip() not in EXCLUDED_ITEMS
-            ]
+        for item_name, item_price in candidates:
+            item_name = item_name.strip()
+
+            if item_name in EXCLUDED_ITEMS:
+                print(f"[SKIP] 除外商品: {item_name}")
+                continue
+
+            filtered_candidates.append((item_name, item_price))
+
+        candidates = filtered_candidates
 
         for item_name, item_price in candidates:
             item_name = item_name.strip()
