@@ -28,7 +28,25 @@ def clean(s):
     return re.sub(r"\s+", " ", s or "").strip()
 
 def category_for(title, url):
-    t = title + " " + url
+    # Prefer the page slug: some official pages use a generic H1 such as "メニュー".
+    slug = url.rsplit("/", 1)[-1].lower()
+    slug_rules = [
+        ("前菜", ("appetizer",)),
+        ("サラダ・スープ", ("salad-and-soup", "soup")),
+        ("パスタ", ("pasta",)),
+        ("ピッツァ", ("pizza",)),
+        ("肉料理", ("meat-dishes",)),
+        ("ごはん・ドリア", ("rice", "doria")),
+        ("デザート", ("dessert", "dolce")),
+        ("ドリンク", ("alcohol-and-drink", "drink")),
+        ("トッピング", ("topping",)),
+        ("期間限定", ("season",)),
+    ]
+    for category, slugs in slug_rules:
+        if any(slug.startswith(x) for x in slugs):
+            return category
+
+    t = (title + " " + url).lower()
     rules = [
         ("前菜", ["前菜", "appetizer"]),
         ("サラダ・スープ", ["サラダ", "スープ", "salad"]),
@@ -42,9 +60,10 @@ def category_for(title, url):
         ("期間限定", ["期間限定", "season"]),
     ]
     for cat, words in rules:
-        if any(w in t.lower() for w in words):
+        if any(w in t for w in words):
             return cat
     return title or "その他"
+
 
 def scrape():
     html = get_html(INDEX)
@@ -54,75 +73,94 @@ def scrape():
         href = urljoin(INDEX, a.get("href", ""))
         if re.match(r"https://www\.olivenooka\.jp/menu/[^?#]+\.html", href) and href not in urls:
             urls.append(href)
-    # Fallback page list in case the menu index hides navigation links from the parser.
+
+    # Known official menu pages are also checked explicitly. This prevents a page
+    # from being skipped when its navigation link is rendered by JavaScript.
     fallback = [
-        "appetizer.html", "salad-and-soup.html", "pasta.html", "pizza.html",
-        "meat-dishes.html", "season.html", "topping.html", "alcohol-and-drink.html"
+        "appetizer.html", "salad-and-soup.html", "soup.html", "pasta.html",
+        "pizza.html", "meat-dishes.html", "season.html", "topping.html",
+        "alcohol-and-drink.html",
     ]
     for slug in fallback:
         u = BASE + "/menu/" + slug
         if u not in urls:
             urls.append(u)
 
-    items, seen = [], set()
+    items, seen, failed_pages, page_counts = [], set(), [], {}
     for url in urls:
         try:
             page = BeautifulSoup(get_html(url), "html.parser")
-        except Exception:
+        except Exception as exc:
+            failed_pages.append(f"{url}: {type(exc).__name__}")
             continue
+
         title_node = page.find(["h1", "h2"])
         page_title = clean(title_node.get_text(" ", strip=True)) if title_node else ""
         category = category_for(page_title, url)
-        for heading in page.find_all(["h3", "h4", "h5"]):
+        headings = page.find_all(["h3", "h4", "h5"])
+        before_count = len(items)
+
+        for heading in headings:
             name = clean(heading.get_text(" ", strip=True))
-            if not name or len(name) > 100:
+            if not name or len(name) > 120:
                 continue
-            # Walk up to the closest product-like container containing exactly one heading and a tax-included price.
-            node, card_text = heading, ""
-            for _ in range(5):
-                node = node.parent
-                if not getattr(node, "get_text", None):
+
+            # Official pages do not use exactly the same product-card nesting.
+            # Read text after each product heading until the next product heading
+            # and extract the tax-included price from that segment.
+            following_text = []
+            for element in heading.next_elements:
+                if getattr(element, "name", None) in ("h3", "h4", "h5"):
                     break
-                candidate = clean(node.get_text(" ", strip=True))
-                headings = node.find_all(["h3", "h4", "h5"])
-                if len(headings) <= 1 and ("税込" in candidate):
-                    card_text = candidate
-                    break
-            if not card_text:
-                continue
-            match = PRICE_RE.search(card_text)
-            if not match:
-                # Some pages format the tax label as 税込¥NNN.
-                match = re.search(r"税込\s*[¥￥]?\s*([\d,]+)", card_text)
+                if isinstance(element, str):
+                    value = clean(str(element))
+                    if value:
+                        following_text.append(value)
+            segment = " ".join(following_text)
+            match = re.search(r"税込\s*[¥￥]?\s*([\d,]+)", segment)
             if not match:
                 continue
+
             price = int(match.group(1).replace(",", ""))
-            if price < 0 or price > 30000:
+            if not 0 < price <= 30000:
                 continue
             if ALCOHOL_WORDS.search(name):
                 continue
-            # Keep the non-alcoholic drink bar lines, but do not import the alcoholic beverage section.
+            # Do not include alcoholic drinks; keep non-alcoholic drink-bar items.
             if category == "ドリンク" and not any(x in name for x in ["ドリンクバー", "ジュニアドリンク"]):
                 continue
+
             key = (name, price)
             if key in seen:
                 continue
             seen.add(key)
-            img = node.find("img") if hasattr(node, "find") else None
+
             image = ""
-            if img:
-                image = urljoin(url, img.get("src") or img.get("data-src") or "")
+            for parent in heading.parents:
+                if getattr(parent, "name", None) in ("article", "li"):
+                    img = parent.find("img")
+                    if img:
+                        image = urljoin(url, img.get("src") or img.get("data-src") or "")
+                    break
             items.append({
                 "name": name, "price": price, "category": category,
                 "image": image, "source": url
             })
+        page_counts[url] = len(items) - before_count
+
     if not items:
-        raise RuntimeError("公式サイトからメニュー情報を読み取れませんでした。")
+        details = "; ".join(failed_pages[:3])
+        raise RuntimeError("公式サイトからメニューを読み取れませんでした。" + (" 取得失敗: " + details if details else ""))
+
+    found_categories = sorted({x["category"] for x in items})
     return {
         "items": items,
         "updated_at": datetime.now().astimezone().isoformat(timespec="seconds"),
         "source": INDEX,
-        "count": len(items)
+        "count": len(items),
+        "categories": found_categories,
+        "failed_pages": failed_pages,
+        "page_counts": page_counts,
     }
 
 def load_cache():
