@@ -918,13 +918,6 @@
       "source": "https://www.olivenooka.jp/menu/data/menu_drink.csv"
     },
     {
-      "name": "ドリンクバー単品",
-      "price": 396,
-      "category": "ドリンク",
-      "image": "https://www.olivenooka.jp/menu/images/menu/k17.png",
-      "source": "https://www.olivenooka.jp/menu/data/menu_drink.csv"
-    },
-    {
       "name": "セットドリンクバー",
       "price": 286,
       "category": "ドリンク",
@@ -932,9 +925,9 @@
       "source": "https://www.olivenooka.jp/menu/data/menu_drink.csv"
     }
   ],
-  "updated_at": "2026-12-14T08:27:57.567224+00:00",
+  "updated_at": "2026-12-14T08:32:54.369786+00:00",
   "source": "https://www.olivenooka.jp",
-  "count": 133,
+  "count": 132,
   "categories": [
     "季節限定",
     "前菜",
@@ -960,7 +953,7 @@
     "肉料理": 7,
     "デザート": 15,
     "お子様": 6,
-    "ドリンク": 19
+    "ドリンク": 18
   },
   "status": "snapshot"
 }
