@@ -15,6 +15,20 @@
       "source": "https://www.olivenooka.jp/menu/data/menu_season.csv"
     },
     {
+      "name": "～トリュフ香る～ ローストポークと半熟卵のクリーム",
+      "price": 979,
+      "category": "季節限定",
+      "image": "https://www.olivenooka.jp/menu/images/menu/a05.png",
+      "source": "https://www.olivenooka.jp/menu/data/menu_season.csv"
+    },
+    {
+      "name": "海の幸といくらのウニクリーム",
+      "price": 979,
+      "category": "季節限定",
+      "image": "https://www.olivenooka.jp/menu/images/menu/a06.png",
+      "source": "https://www.olivenooka.jp/menu/data/menu_season.csv"
+    },
+    {
       "name": "焼きたてアップルパイ",
       "price": 649,
       "category": "季節限定",
@@ -925,9 +939,9 @@
       "source": "https://www.olivenooka.jp/menu/data/menu_drink.csv"
     }
   ],
-  "updated_at": "2026-12-15T01:22:53.323867+00:00",
+  "updated_at": "2026-12-16T00:59:43.032362+00:00",
   "source": "https://www.olivenooka.jp",
-  "count": 132,
+  "count": 134,
   "categories": [
     "季節限定",
     "前菜",
@@ -943,7 +957,7 @@
   ],
   "failed_pages": [],
   "page_counts": {
-    "季節限定": 4,
+    "季節限定": 6,
     "前菜": 27,
     "スープ": 3,
     "サラダ": 7,
