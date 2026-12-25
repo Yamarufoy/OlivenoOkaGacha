@@ -43,6 +43,20 @@
       "source": "https://www.olivenooka.jp/menu/data/menu_season.csv"
     },
     {
+      "name": "うにとイカのクリームスープパスタ",
+      "price": 979,
+      "category": "季節限定",
+      "image": "https://www.olivenooka.jp/menu/images/menu/a07.png",
+      "source": "https://www.olivenooka.jp/menu/data/menu_season.csv"
+    },
+    {
+      "name": "～トリュフ香る～ ウフマヨポテト焼き",
+      "price": 429,
+      "category": "季節限定",
+      "image": "https://www.olivenooka.jp/menu/images/menu/a08.png",
+      "source": "https://www.olivenooka.jp/menu/data/menu_season.csv"
+    },
+    {
       "name": "カクテルえびバジル",
       "price": 319,
       "category": "前菜",
@@ -939,9 +953,9 @@
       "source": "https://www.olivenooka.jp/menu/data/menu_drink.csv"
     }
   ],
-  "updated_at": "2026-12-24T00:45:02.314706+00:00",
+  "updated_at": "2026-12-25T00:45:24.484334+00:00",
   "source": "https://www.olivenooka.jp",
-  "count": 134,
+  "count": 136,
   "categories": [
     "季節限定",
     "前菜",
@@ -957,7 +971,7 @@
   ],
   "failed_pages": [],
   "page_counts": {
-    "季節限定": 6,
+    "季節限定": 8,
     "前菜": 27,
     "スープ": 3,
     "サラダ": 7,
